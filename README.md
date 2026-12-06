@@ -73,14 +73,9 @@ b.setGain(1, const Duration(seconds: 5));
 
 ## Building
 
-libpd is a git submodule. To clone it:
-
-```
-git clone --recursive https://github.com/filip-dobrocky/flutter_libpd
-```
-
 The plugin compiles libpd from source with the NDK's CMake (3.22 or later)
-when the app builds.
+when the app builds. libpd is vendored in `third_party/libpd`; see its
+`VERSION`, and update it with `tool/update_libpd.sh <tag>`.
 
 ## License
 

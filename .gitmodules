@@ -1,3 +1,0 @@
-[submodule "third_party/libpd"]
-	path = third_party/libpd
-	url = https://github.com/libpd/libpd.git
