@@ -1,0 +1,7 @@
+flutter_libpd bundles and compiles:
+
+- libpd and Pure Data (third_party/libpd), Copyright Miller Puckette and
+  others, under the Standard Improved BSD License: third_party/libpd/LICENSE.txt
+  and third_party/libpd/pure-data/LICENSE.txt.
+- miniaudio (src/miniaudio.h), Copyright David Reid, public domain or MIT-0
+  at your choice: see the end of src/miniaudio.h.

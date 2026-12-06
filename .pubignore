@@ -1,0 +1,50 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+# Libraries should not include pubspec.lock, per https://dart.dev/guides/libraries/private-files#pubspeclock.
+/pubspec.lock
+**/doc/api/
+.dart_tool/
+.flutter-plugins-dependencies
+/build/
+/coverage/
+
+# Not built by the plugin: only libpd_wrapper/, pure-data/src and
+# pure-data/extra C sources (plus licenses) are needed.
+/third_party/libpd/*
+!/third_party/libpd/libpd_wrapper/
+!/third_party/libpd/pure-data/
+!/third_party/libpd/LICENSE.txt
+/third_party/libpd/pure-data/*
+!/third_party/libpd/pure-data/src/
+!/third_party/libpd/pure-data/extra/
+!/third_party/libpd/pure-data/LICENSE.txt
+/third_party/libpd/pure-data/extra/**/*.pd
+/third_party/libpd/pure-data/extra/**/*.txt
+/third_party/libpd/pure-data/extra/**/*.aif*
+/third_party/libpd/pure-data/extra/**/*.wav
+/third_party/libpd/pure-data/src/*.tk
+/third_party/libpd/pure-data/src/*.tcl
